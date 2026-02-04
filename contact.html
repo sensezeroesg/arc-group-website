@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>문의하기 | ARC Group</title>
+    <meta name="description" content="ARC Group에 문의하세요. 전문 컨설턴트가 맞춤형 글로벌 진출 전략을 제안해드립니다.">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@400;500;600;700&family=Noto+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <a href="index.html" class="logo">ARC Group</a>
+        <nav class="nav" id="nav">
+            <a href="index.html" class="nav-link">홈</a>
+            <a href="services.html" class="nav-link">서비스</a>
+            <a href="services.html#logistics" class="nav-link">글로벌 물류</a>
+            <a href="services.html#ecommerce" class="nav-link">자사몰</a>
+            <a href="pricing.html" class="nav-link">가격</a>
+            <a href="about.html" class="nav-link">회사소개</a>
+        </nav>
+        <a href="contact.html" class="btn btn-primary btn-sm">문의하기</a>
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="메뉴">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </header>
+
+    <!-- Page Hero -->
+    <section class="page-hero">
+        <span class="badge">
+            <i data-lucide="globe" style="width: 16px; height: 16px;"></i>
+            Contact Us
+        </span>
+        <h1 class="page-title">무료 상담 신청</h1>
+        <p class="page-subtitle">전문 컨설턴트가 맞춤형 글로벌 진출 전략을 제안해드립니다</p>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section">
+        <div class="contact-grid">
+            <div class="contact-info">
+                <h3>연락처 정보</h3>
+                <p>궁금한 점이 있으시면 언제든지 연락주세요.<br>빠른 시일 내에 답변드리겠습니다.</p>
+
+                <div class="contact-details">
+                    <div class="contact-detail-item">
+                        <div class="contact-detail-icon">
+                            <i data-lucide="mail"></i>
+                        </div>
+                        <div>
+                            <h4>이메일</h4>
+                            <p>business.arcgroup@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-detail-item">
+                        <div class="contact-detail-icon">
+                            <i data-lucide="phone"></i>
+                        </div>
+                        <div>
+                            <h4>전화번호</h4>
+                            <p>010-4799-1150</p>
+                        </div>
+                    </div>
+                    <div class="contact-detail-item">
+                        <div class="contact-detail-icon">
+                            <i data-lucide="map-pin"></i>
+                        </div>
+                        <div>
+                            <h4>주소</h4>
+                            <p>경기도 수원시 권선구 노림로 25-5</p>
+                        </div>
+                    </div>
+                    <div class="contact-detail-item">
+                        <div class="contact-detail-icon">
+                            <i data-lucide="clock"></i>
+                        </div>
+                        <div>
+                            <h4>운영시간</h4>
+                            <p>평일 09:00 - 18:00</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact-form-container">
+                <form class="contact-form" id="contactForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name">이름 *</label>
+                            <input type="text" id="name" name="name" placeholder="홍길동" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="company">회사명 *</label>
+                            <input type="text" id="company" name="company" placeholder="회사명" required>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="email">이메일 *</label>
+                            <input type="email" id="email" name="email" placeholder="example@company.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">연락처 *</label>
+                            <input type="tel" id="phone" name="phone" placeholder="010-0000-0000" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="service">관심 서비스</label>
+                        <select id="service" name="service">
+                            <option value="">서비스 선택</option>
+                            <option value="marketplace">마켓플레이스 입점·운영</option>
+                            <option value="fulfillment">글로벌 풀필먼트</option>
+                            <option value="warehouse">해외 창고·재고 관리</option>
+                            <option value="d2c">D2C 자사몰 구축</option>
+                            <option value="consulting">종합 컨설팅</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="budget">예상 월 예산</label>
+                        <select id="budget" name="budget">
+                            <option value="">예산 선택</option>
+                            <option value="under-100">100만원 미만</option>
+                            <option value="100-300">100만원 ~ 300만원</option>
+                            <option value="300-500">300만원 ~ 500만원</option>
+                            <option value="500-1000">500만원 ~ 1,000만원</option>
+                            <option value="over-1000">1,000만원 이상</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">문의 내용 *</label>
+                        <textarea id="message" name="message" placeholder="문의 내용을 자세히 적어주세요. (현재 사업 현황, 목표 시장, 관심 서비스 등)" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">상담 신청하기</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="cta-content">
+            <h2 class="cta-title">빠른 연락을 원하시나요?</h2>
+            <p class="cta-desc">카카오톡으로 실시간 상담이 가능합니다</p>
+            <a href="#" class="cta-btn">
+                <i data-lucide="message-circle" style="width: 18px; height: 18px;"></i>
+                카카오톡 상담
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-main">
+            <div class="footer-brand">
+                <span class="footer-logo">ARC Group</span>
+                <p>ARC Group은 데이터 기반의 크로스보더 이커머스 전문 기업입니다. 마켓 리서치부터 마켓플레이스 운영, 풀필먼트, D2C까지 End-to-End 솔루션을 제공합니다.</p>
+            </div>
+            <div class="footer-links">
+                <div class="footer-col">
+                    <h4>서비스</h4>
+                    <a href="services.html#marketplace">해외 판매 대행</a>
+                    <a href="services.html#logistics">해외 물류</a>
+                    <a href="services.html#warehouse">해외 Warehouse</a>
+                    <a href="services.html#ecommerce">자사몰 구축</a>
+                </div>
+                <div class="footer-col">
+                    <h4>회사</h4>
+                    <a href="about.html">회사소개</a>
+                    <a href="pricing.html">가격</a>
+                    <a href="contact.html">문의하기</a>
+                </div>
+                <div class="footer-col">
+                    <h4>연락처</h4>
+                    <p class="contact-item">
+                        <i data-lucide="mail" style="width: 14px; height: 14px;"></i>
+                        business.arcgroup@gmail.com
+                    </p>
+                    <p class="contact-item">
+                        <i data-lucide="phone" style="width: 14px; height: 14px;"></i>
+                        010-4799-1150
+                    </p>
+                    <p class="contact-item">
+                        <i data-lucide="map-pin" style="width: 14px; height: 14px;"></i>
+                        수원시 권선구 노림로 25-5
+                    </p>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2025 ARC Group. All rights reserved.</p>
+            <div class="footer-social">
+                <a href="#" aria-label="Instagram"><i data-lucide="instagram"></i></a>
+                <a href="#" aria-label="LinkedIn"><i data-lucide="linkedin"></i></a>
+                <a href="#" aria-label="YouTube"><i data-lucide="youtube"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script>
+        lucide.createIcons();
+
+        // Form submission
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('문의가 접수되었습니다. 빠른 시일 내에 연락드리겠습니다.');
+            this.reset();
+        });
+    </script>
+</body>
+</html>
